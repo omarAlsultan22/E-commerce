@@ -25,7 +25,7 @@ class HiveStoreImpl implements HiveStore {
   @override
   Future<void> init() async {
     try {
-      _hive.initFlutter();
+      await _hive.initFlutter();
       _hive.registerAdapter(OrderModelAdapter());
       _box = await _hive.openBox<OrderModel>('shoppingList');
     } catch (e) {

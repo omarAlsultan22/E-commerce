@@ -38,6 +38,7 @@ dependencies:
   firebase_core: ^5.1.0
   cloud_firestore: ^7.1.0
   firebase_auth: ^7.0.1
+  material_ui: ^1.11.1
   cupertino_icons: ^2.0.0
   flutter_inappwebview: ^6.1.5
   conditional_builder_null_safety: ^0.0.6
@@ -52,7 +53,7 @@ dependencies:
   path: ^1.9.1
   location: ^10.0.2
   geocoding: ^5.0.1
-  permission_handler: ^13.0.2
+  permission_handler: ^12.0.3
   google_maps_flutter: ^2.19.0
   crypto: ^3.0.8
   provider: ^6.1.5+1

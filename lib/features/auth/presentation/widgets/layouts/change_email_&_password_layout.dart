@@ -10,7 +10,7 @@ import 'package:international_cuisine/core/constants/app_colors.dart';
 import '../../../../../core/data/models/message_result.dart';
 import '../../../utils/validate/password_validation.dart';
 import '../../../utils/validate/email_validation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../mixins/auth_mixin.dart';
 
 

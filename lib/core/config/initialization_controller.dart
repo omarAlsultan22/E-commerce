@@ -20,7 +20,7 @@ class InitializationController {
   bool _isInitialized = false;
 
   Future<void> _initializeServices() async {
-    await Future.wait<void>([
+    await Future.wait([
       _hiveStore.init(),
       _sessionService.loadFromStorage(),
       Firebase.initializeApp(
