@@ -88,7 +88,7 @@ class CartDataState extends MainAppSupState {
 
   @override
   CartDataSuccessState get dataModels =>
-      throw CartDataSuccessState(shoppingList: shoppingList);
+      CartDataSuccessState(shoppingList: shoppingList);
 
   @override
   R when<R>({

@@ -80,9 +80,7 @@ class CategoriesState extends MainAppSupState {
   }
 
   @override
-  // TODO: implement dataModels
   CategoriesSuccessState get dataModels =>
-      throw
       CategoriesSuccessState(
           messageResult: messageResult,
           categoriesModel: categoriesModel

@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../core/di/service _locator.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../core/navigation/navigation_keys.dart';
 import '../core/providers/connectivity_provider.dart';

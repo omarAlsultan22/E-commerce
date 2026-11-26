@@ -3,7 +3,7 @@ import 'package:international_cuisine/features/home/presentation/states/home_dat
 import '../../../../core/presentation/widgets/states/initial_state_widget.dart';
 import '../../../cuisines/constants/cuisines_constants.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import '../cubits/home_data_cubit.dart';
 import 'intro_screen.dart';
 

@@ -1,6 +1,6 @@
 import 'dart:async';
-import 'package:flutter/material.dart';
 import '../../helpers/image_preloader.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../helpers/cuisine_navigation_helper.dart';
 import '../../controllers/slide_animation_controller.dart';
 import '../../controllers/rotation_animation_controller.dart';

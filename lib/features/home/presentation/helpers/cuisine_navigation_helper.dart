@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:international_cuisine/core/presentation/widgets/navigation/navigator_push.dart';
 
 // Screens

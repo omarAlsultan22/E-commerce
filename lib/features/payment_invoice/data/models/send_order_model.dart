@@ -1,5 +1,5 @@
-import 'package:international_cuisine/features/cart/data/models/order_model.dart';
 import '../../../../core/data/models/base/json_model.dart';
+import 'package:international_cuisine/features/cart/data/models/order_model.dart';
 
 
 class SendOrderModel implements JsonModel{

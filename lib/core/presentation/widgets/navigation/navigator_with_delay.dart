@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'navigator_push_replacement.dart';
+import 'package:material_ui/material_ui.dart';
 
 
 class BuildNavigatorWithDelay {

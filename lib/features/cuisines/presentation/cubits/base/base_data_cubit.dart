@@ -2,10 +2,10 @@ import '../../states/categories_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../data/models/categories_model.dart';
 import '../../../domain/use_cases/cuisine_data_use_case.dart';
+import '../../../../../core/providers/connectivity_provider.dart';
 import '../../../../../core/presentation/states/app_sub_states.dart';
 import '../../../../../core/presentation/mixins/error_handler_mixin.dart';
 import 'package:international_cuisine/core/errors/exceptions/network_app_exception.dart';
-import '../../../../../core/providers/connectivity_provider.dart';
 
 
 abstract class BaseCuisineCubit extends Cubit<CategoriesState> with ErrorHandlerMixin<CategoriesState> {

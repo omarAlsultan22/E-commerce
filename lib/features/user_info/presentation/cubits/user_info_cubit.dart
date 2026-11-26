@@ -2,10 +2,10 @@ import '../states/states/user_info_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../domain/use_cases/user_info_use_case.dart';
 import '../../../../core/data/models/message_result.dart';
+import '../../../../core/providers/connectivity_provider.dart';
 import '../../../../core/presentation/states/app_sub_states.dart';
 import '../../../../core/errors/exceptions/network_app_exception.dart';
 import '../../../../core/presentation/mixins/error_handler_mixin.dart';
-import '../../../../core/providers/connectivity_provider.dart';
 
 
 class UserInfoCubit extends Cubit<UserInfoState> with ErrorHandlerMixin<UserInfoState> {

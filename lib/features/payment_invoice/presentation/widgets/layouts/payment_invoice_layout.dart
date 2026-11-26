@@ -1,4 +1,3 @@
-import '../../../../../shared/utils/image_helpers.dart';
 import 'package:international_cuisine/core/constants/app_paddings.dart';
 import 'package:international_cuisine/core/constants/app_borders.dart';
 import 'package:international_cuisine/core/constants/app_strings.dart';
@@ -7,8 +6,9 @@ import 'package:international_cuisine/core/constants/app_values.dart';
 import 'package:international_cuisine/core/constants/app_spaces.dart';
 import '../../../../home/presentation/screens/home_screen.dart';
 import '../../../../../core/data/models/user_model.dart';
+import '../../../../../shared/utils/image_helpers.dart';
 import '../../../../cart/data/models/order_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 
 class PaymentInvoiceLayout extends StatefulWidget {
@@ -218,7 +218,7 @@ class _PaymentInvoiceLayoutState extends State<PaymentInvoiceLayout> {
         ),
         AppSpaces.verticalSpacing_8,
         _buildInfoRow('الاسم: ${userModel.firstName + userModel.lastName}'),
-        _buildInfoRow('العنوان: ${userModel.userLocation!}'),
+        _buildInfoRow('العنوان: ${userModel.userLocation}'),
         _buildInfoRow('الهاتف: ${userModel.userPhone}'),
         _buildInfoRow('وقت التوصيل المتوقع: 45-30 دقيقة'),
       ],

@@ -8,8 +8,8 @@ import 'package:google_maps_flutter/google_maps_flutter.dart';
 import '../../../../../core/constants/app_keys.dart';
 import '../../managers/location_manager.dart';
 import '../widgets/address_panel_widget.dart';
+import 'package:material_ui/material_ui.dart';
 import '../widgets/loading_view_widget.dart';
-import 'package:flutter/material.dart';
 
 
 class FixedLocationPicker extends StatefulWidget {
@@ -48,7 +48,7 @@ class _FixedLocationPickerState extends State<FixedLocationPicker> {
         key: AppKeys.location,
       );
 
-      if (savedAddress != null && savedAddress.isNotEmpty && mounted) {
+      if (savedAddress.isNotEmpty && savedAddress.isNotEmpty && mounted) {
         // Update the address in the location manager
         _locationManager =
             LocationManager(); // Re-initialize with saved address

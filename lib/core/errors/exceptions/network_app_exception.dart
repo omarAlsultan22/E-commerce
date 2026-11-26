@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import '../../network/domain/i_connectivity_service.dart';
 import 'package:international_cuisine/core/errors/exceptions/base/app_exception.dart';
 import 'package:international_cuisine/core/presentation/widgets/internet_unavailability.dart';

@@ -1,7 +1,7 @@
 import 'item_image_section.dart';
 import 'item_action_buttons.dart';
-import 'package:flutter/material.dart';
 import '../../data/models/data_model.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:international_cuisine/core/constants/app_colors.dart';
 import 'package:international_cuisine/core/constants/app_paddings.dart';
 import 'package:international_cuisine/core/presentation/widgets/build_snack_bar.dart';

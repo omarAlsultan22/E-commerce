@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import '../../data/models/data_model.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../domain/services/size_price_calculator.dart';
 import 'package:international_cuisine/core/constants/app_colors.dart';
 import 'package:international_cuisine/core/constants/app_borders.dart';
@@ -56,13 +56,14 @@ class ItemActionButtons extends StatelessWidget {
           contentPadding: EdgeInsets.symmetric(horizontal: 8.0),
         ),
         value: dataModel.selectedItem.toString(),
-        items: items.map((item) => DropdownMenuItem<String>(
-          value: item,
-          child: Text(
-            item,
-            style: AppTextStyles.textStyle16,
-          ),
-        )).toList(),
+        items: items.map((item) =>
+            DropdownMenuItem<String>(
+              value: item,
+              child: Text(
+                item,
+                style: AppTextStyles.textStyle16,
+              ),
+            )).toList(),
         onChanged: (item) {
           if (item != null) {
             dataModel.selectedItem = int.parse(item);
@@ -91,7 +92,8 @@ class ItemActionButtons extends StatelessWidget {
   }
 
   Widget _buildBuyNowButton() {
-    final totalPrice = SizePriceCalculator.calculatePrice(dataModel, currentSizeIndex) * dataModel.selectedItem;
+    final totalPrice = SizePriceCalculator.calculatePrice(
+        dataModel, currentSizeIndex) * dataModel.selectedItem;
 
     return Expanded(
       child: MaterialButton(

@@ -10,6 +10,7 @@ import 'package:international_cuisine/features/user_info/data/models/user_info_s
 class UserInfoState extends MainAppSupState {
   final UserModel? userModel;
   final MessageResult messageResult;
+
   const UserInfoState({
     this.userModel,
     required super.subState,

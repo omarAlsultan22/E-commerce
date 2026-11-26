@@ -1,8 +1,8 @@
 import '../states/cart_data_state.dart';
 import '../../data/models/order_model.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import '../../domain/use_cases/cart_data_use_case.dart';
 import '../../../cuisines/data/models/data_model.dart';
+import '../../domain/use_cases/cart_data_use_case.dart';
 import '../../../../core/presentation/mixins/error_handler_mixin.dart';
 import 'package:international_cuisine/core/presentation/states/app_sub_states.dart';
 

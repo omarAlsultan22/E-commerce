@@ -1,7 +1,7 @@
 import 'item_rating.dart';
 import 'item_size_selector.dart';
-import 'package:flutter/material.dart';
 import '../../data/models/data_model.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:international_cuisine/core/constants/app_values.dart';
 import 'package:international_cuisine/core/constants/app_colors.dart';
 import 'package:international_cuisine/shared/utils/image_helpers.dart';
@@ -81,7 +81,9 @@ class _ItemImageSectionState extends State<ItemImageSection> {
   }
 
   Widget _buildImage() {
-    final screenSize = MediaQuery.of(context).size;
+    final screenSize = MediaQuery
+        .of(context)
+        .size;
     return GestureDetector(
       onTap: widget.onSizeChanged,
       child: ClipRRect(

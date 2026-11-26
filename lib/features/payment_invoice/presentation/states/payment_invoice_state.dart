@@ -40,7 +40,6 @@ class PaymentInvoiceState extends MainAppSupState {
   }
 
   @override
-  // TODO: implement dataModels
   PaymentInvoiceSuccessState get dataModels =>
       PaymentInvoiceSuccessState(
           userModel: userModel!,

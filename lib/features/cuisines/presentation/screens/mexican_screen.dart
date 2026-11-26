@@ -1,6 +1,6 @@
+import 'package:cupertino_ui/cupertino_ui.dart';
 import '../cubits/base/base_data_cubit.dart';
 import '../cubits/mexican_data_cubit.dart';
-import 'package:flutter/cupertino.dart';
 import 'base/base_cuisine_screen.dart';
 
 

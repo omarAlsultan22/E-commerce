@@ -14,7 +14,7 @@ import 'package:international_cuisine/core/constants/app_sizes.dart';
 import '../../../../../core/data/models/message_result.dart';
 import '../../../data/models/categories_model.dart';
 import '../../../data/models/data_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../item_builder.dart';
 
 
@@ -29,8 +29,8 @@ class SearchableListBuilder extends StatefulWidget {
   final void Function(int, int) updateRate;
 
   SearchableListBuilder({
-    this.isLocked = false,
     required this.title,
+    this.isLocked = false,
     required this.clearData,
     required this.updateRate,
     required this.getMoreData,

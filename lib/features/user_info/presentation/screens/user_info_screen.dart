@@ -5,8 +5,8 @@ import '../../../../core/di/service _locator.dart';
 import '../widgets/layouts/user_info_layout.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../states/states/user_info_state.dart';
+import 'package:material_ui/material_ui.dart';
 import '../cubits/user_info_cubit.dart';
-import 'package:flutter/material.dart';
 
 
 class UserInfoScreen extends StatelessWidget {

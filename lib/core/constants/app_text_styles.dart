@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:international_cuisine/core/constants/app_sizes.dart';
 import 'package:international_cuisine/core/constants/app_colors.dart';
 

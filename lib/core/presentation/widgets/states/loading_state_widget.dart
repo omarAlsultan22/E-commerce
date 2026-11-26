@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../../shared/utils/image_helpers.dart';
 import 'package:international_cuisine/core/constants/app_assets.dart';
 

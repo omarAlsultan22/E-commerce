@@ -40,7 +40,6 @@ class HomeDataState extends MainAppSupState {
   }
 
   @override
-  // TODO: implement dataModels
   HomeDataSuccessState get dataModels =>
       HomeDataSuccessState(
           homeData: homeData,
