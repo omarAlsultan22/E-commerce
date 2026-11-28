@@ -25,7 +25,7 @@ mixin AuthMixin<T extends StatefulWidget> on State<T> {
     VoidCallback? onClear,
   }) {
     handleMessageResult(messageResult: messageResult);
-    if (messageResult.error == null) {
+    if (messageResult.message != null && messageResult.error == null) {
       onClear?.call();
       onNavigate();
     }

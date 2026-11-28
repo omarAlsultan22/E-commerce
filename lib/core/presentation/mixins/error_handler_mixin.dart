@@ -7,7 +7,7 @@ mixin ErrorHandlerMixin<State> on Cubit<State> {
   void handleError({
     required Object error,
     required StackTrace stackTrace,
-    required State Function(AppException failure) onError,
+    required State Function(AppException failure) onError
   }) {
     final errorHandler = ErrorHandler(
       error: error,
